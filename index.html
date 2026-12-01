@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فروشگاه سوپری آنلاین</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="script.js" rel="preload" as="script" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <button class="mobile-menu-btn">
+          <i class="ri-menu-line"></i>
+        </button>
+        <div class="nav-brand">
+          <i class="ri-shopping-cart-2-line"></i>
+          <h1>ابوعلی</h1>
+        </div>
+        <ul class="nav-menu">
+          <li>
+            <a href="#home">
+              <i class="ri-home-2-line"> خانه</i>
+            </a>
+          </li>
+
+          <li>
+            <a href="#add">
+              <i class="ri-map-pin-line"> آدرس های ما</i>
+            </a>
+          </li>
+
+          <li>
+            <a href="#pro">
+              <i class="ri-shopping-bag-line"> محصولات</i>
+            </a>
+          </li>
+
+          <li>
+            <a href="#about">
+              <i class="ri-information-2-line"> در باره ما</i>
+            </a>
+          </li>
+
+          <li>
+            <a href="#contact">
+              <i class="ri-contacts-fill"> تماس با ما</i>
+            </a>
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn-search">
+            <i class="ri-search-line"></i>
+          </button>
+          <button class="btn-cart">
+            <i class="ri-shopping-basket-line"></i>
+            <span class="cart-count">3</span>
+          </button>
+          <button class="btn-user">
+            <i class="ri-user-2-line"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>بهترین محصولات روز با قیمت استثنایی</h2>
+        <p>
+          کشف کنید مجموعه منتخب ما از لبنیات و تخم مرغ،تنقلات و خوراکی های میان
+          وعده، نوشیدنی ها و دیگر لوازم با بهترین قیمت ها در ایران
+        </p>
+        <button class="btn-primary">
+          <i class="ri-space-ship-2-line"></i>
+          همین حالا خرید کنید
+        </button>
+      </div>
+      <div class="hero-image">
+        <img src="image/image-hero.webp" alt="hero" />
+      </div>
+    </section>
+    <div class="date-display">
+      <h3>
+        <i class="ri-calendar-2-line"></i>
+        :تاریخ امروز به شمسی
+      </h3>
+      <div id="persian-date">در حال بارگذاری...</div>
+    </div>
+
+    <section id="add">
+      <div class="container">
+        <h2 class="section-title">خدمات ویژه فروشگاه ما</h2>
+
+        <div class="ad-cards">
+          <div class="ad-card">
+            <div class="ad-header">
+              <div class="ad-icon"><i class="ri-truck-line"></i></div>
+              <h3 class="ad-title">ارسال سریع سفارش</h3>
+            </div>
+            <div class="ad-details">
+              <p><i class="ri-check-line"></i> تحویل سریع محصولات</p>
+              <p><i class="ri-check-line"></i> ارسال درب منزل</p>
+              <p><i class="ri-check-line"></i> صرفه‌جویی در زمان</p>
+            </div>
+          </div>
+
+          <div class="ad-card">
+            <div class="ad-header">
+              <div class="ad-icon"><i class="ri-price-tag-3-line"></i></div>
+              <h3 class="ad-title">تخفیف‌های ویژه</h3>
+            </div>
+            <div class="ad-details">
+              <p><i class="ri-check-line"></i> تخفیف محصولات منتخب</p>
+              <p><i class="ri-check-line"></i> پیشنهادهای روزانه</p>
+              <p><i class="ri-check-line"></i> قیمت‌های مناسب</p>
+            </div>
+          </div>
+
+          <div class="ad-card">
+            <div class="ad-header">
+              <div class="ad-icon"><i class="ri-shield-check-line"></i></div>
+              <h3 class="ad-title">تضمین کیفیت</h3>
+            </div>
+            <div class="ad-details">
+              <p><i class="ri-check-line"></i> محصولات باکیفیت</p>
+              <p><i class="ri-check-line"></i> تضمین تازگی کالا</p>
+              <p><i class="ri-check-line"></i> خرید مطمئن</p>
+            </div>
+          </div>
+
+          <div class="ad-card">
+            <div class="ad-header">
+              <div class="ad-icon">
+                <i class="ri-customer-service-2-line"></i>
+              </div>
+              <h3 class="ad-title">پشتیبانی مشتریان</h3>
+            </div>
+            <div class="ad-details">
+              <p><i class="ri-check-line"></i> پاسخ‌گویی به مشتریان</p>
+              <p><i class="ri-check-line"></i> راهنمایی هنگام خرید</p>
+              <p><i class="ri-check-line"></i> رسیدگی به درخواست‌ها</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pro" class="pro-section">
+      <div class="container">
+        <h2 class="section-title">محصولات پر فروش</h2>
+        <div class="pro-grid">
+          <div class="pro-card">
+            <div class="pro-badge">تخفیف % 20</div>
+            <img src="image/1.jfif" alt="" class="pro-image" />
+            <div class="pro-info">
+              <h3 class="pro-title">برنج اعلاء پاکستانی</h3>
+              <p class="pro-des">دانه بلند، خوش‌پخت و خوش‌عطر</p>
+              <div class="pro-price">
+                <span class="cu-price">30000000</span>
+                <span class="old-price">35000000</span>
+                <span class="off"> تخفیف % 20</span>
+              </div>
+              <div class="pro-rating">
+                <span class="rating-stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-half-s-line"></i>
+                </span>
+                <span class="rating-count">(200)</span>
+              </div>
+              <button class="btn-add-cart">
+                <i class="ri-shopping-bag-fill"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div class="pro-badge">تخفیف % 20</div>
+            <img src="image/2.webp" alt="" class="pro-image" />
+            <div class="pro-info">
+              <h3 class="pro-title">روغن مایع خوراکی</h3>
+              <p class="pro-des">مناسب برای پخت‌وپز و سرخ‌کردن</p>
+              <div class="pro-price">
+                <span class="cu-price">30000000</span>
+                <span class="old-price">35000000</span>
+                <span class="off"> تخفیف % 20</span>
+              </div>
+              <div class="pro-rating">
+                <span class="rating-stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-half-s-line"></i>
+                </span>
+                <span class="rating-count">(200)</span>
+              </div>
+              <button class="btn-add-cart">
+                <i class="ri-shopping-bag-fill"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div class="pro-badge">تخفیف % 20</div>
+            <img src="image/3.webp" alt="" class="pro-image" />
+            <div class="pro-info">
+              <h3 class="pro-title">چای ممتاز ایرانی</h3>
+              <p class="pro-des">خوش‌رنگ و خوش‌عطر با طعمی دل‌نشین</p>
+              <div class="pro-price">
+                <span class="cu-price">30000000</span>
+                <span class="old-price">35000000</span>
+                <span class="off"> تخفیف % 20</span>
+              </div>
+              <div class="pro-rating">
+                <span class="rating-stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-half-s-line"></i>
+                </span>
+                <span class="rating-count">(200)</span>
+              </div>
+              <button class="btn-add-cart">
+                <i class="ri-shopping-bag-fill"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div class="pro-badge">تخفیف % 20</div>
+            <img src="image/1.jfif" alt="" class="pro-image" />
+            <div class="pro-info">
+              <h3 class="pro-title">برنج طارم درجه یک</h3>
+              <p class="pro-des">کیفیت عالی و عطر طبیعی</p>
+              <div class="pro-price">
+                <span class="cu-price">30000000</span>
+                <span class="old-price">35000000</span>
+                <span class="off"> تخفیف % 20</span>
+              </div>
+              <div class="pro-rating">
+                <span class="rating-stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-half-s-line"></i>
+                </span>
+                <span class="rating-count">(200)</span>
+              </div>
+              <button class="btn-add-cart">
+                <i class="ri-shopping-bag-fill"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div class="pro-badge">تخفیف % 20</div>
+            <img src="image/2.webp" alt="" class="pro-image" />
+            <div class="pro-info">
+              <h3 class="pro-title">روغن آفتابگردان</h3>
+              <p class="pro-des">تهیه‌شده از دانه‌های مرغوب آفتابگردان</p>
+              <div class="pro-price">
+                <span class="cu-price">30000000</span>
+                <span class="old-price">35000000</span>
+                <span class="off"> تخفیف % 20</span>
+              </div>
+              <div class="pro-rating">
+                <span class="rating-stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-half-s-line"></i>
+                </span>
+                <span class="rating-count">(200)</span>
+              </div>
+              <button class="btn-add-cart">
+                <i class="ri-shopping-bag-fill"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div class="pro-badge">تخفیف % 20</div>
+            <img src="image/3.webp" alt="" class="pro-image" />
+            <div class="pro-info">
+              <h3 class="pro-title">چای سیاه ممتاز</h3>
+              <p class="pro-des">مناسب برای مصرف روزانه و پذیرایی</p>
+              <div class="pro-price">
+                <span class="cu-price">30000000</span>
+                <span class="old-price">35000000</span>
+                <span class="off"> تخفیف % 20</span>
+              </div>
+              <div class="pro-rating">
+                <span class="rating-stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-half-s-line"></i>
+                </span>
+                <span class="rating-count">(200)</span>
+              </div>
+              <button class="btn-add-cart">
+                <i class="ri-shopping-bag-fill"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="fts-section">
+      <div class="container">
+        <h2 class="section-title">چرا ابو علی ؟</h2>
+        <div class="fts-grid">
+          <div class="ft-item">
+            <div class="ft-icon">
+              <i class="ri-truck-fill"></i>
+            </div>
+            <h3>ارسال سریع</h3>
+            <p>سفارش‌های شما در کوتاه‌ترین زمان ممکن به دستتان می‌رسد.</p>
+          </div>
+          <div class="ft-item">
+            <div class="ft-icon">
+              <i class="ri-shield-check-line"></i>
+            </div>
+            <h3>تضمین اصالت کالا</h3>
+            <p>ارائه محصولات باکیفیت و توجه به اصالت کالاهای فروشگاه.</p>
+          </div>
+          <div class="ft-item">
+            <div class="ft-icon">
+              <i class="ri-price-tag-3-line"></i>
+            </div>
+            <h3>قیمت مناسب</h3>
+            <p>تلاش ما ارائه محصولات با قیمت مناسب و پیشنهادهای ویژه است.</p>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="fts-grid">
+          <div class="ft-item">
+            <div class="ft-icon">
+              <i class="ri-customer-service-2-line"></i>
+            </div>
+            <h3>پشتیبانی مشتریان</h3>
+            <p>برای پاسخ‌گویی به پرسش‌ها و راهنمایی خرید در کنار شما هستیم.</p>
+          </div>
+          <div class="ft-item">
+            <div class="ft-icon">
+              <i class="ri-shopping-basket-2-line"></i>
+            </div>
+            <h3>تنوع محصولات</h3>
+            <p>مجموعه‌ای از کالاهای خوراکی و اقلام مورد نیاز روزانه.</p>
+          </div>
+          <div class="ft-item">
+            <div class="ft-icon">
+              <i class="ri-shopping-cart-2-line"></i>
+            </div>
+            <h3>خرید آسان</h3>
+            <p>محصولات مورد نیاز خود را به‌راحتی از فروشگاه انتخاب کنید.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-section" id="contact">
+      <div class="container">
+        <div class="nl-content">
+          <h2>در جریان جدیدترین‌ها باشید</h2>
+          <p>
+            با عضویت در خبرنامه، پیشنهادات ویژه، تخفیف‌های استثنایی و محصولات
+            جدید را قبل از همه دریافت کنید
+          </p>
+          <form action="" class="nl-form">
+            <input
+              type="email"
+              placeholder="آدرس ایمیل خود را وارد کنید"
+              required
+            />
+            <button class="btn-primary" type="submit">
+              <i class="ri-send-plane-fill"></i>
+              عضویت
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>
+              <i class="ri-shopping-cart-2-line"></i>
+              ابو علی
+            </h3>
+            <p>
+              مجموعه ابو علی بیش از 10 سال سابقه، ارائه دهنده بهترین محصولات
+              مواد خوراکی با قیمت مناسب و خدمات پس از فروش در ایران
+            </p>
+            <div class="sl-links">
+              <a href="#"><i class="ri-instagram-fill"></i></a>
+              <a href="#"><i class="ri-telegram-fill"></i></a>
+              <a href="#"><i class="ri-whatsapp-fill"></i></a>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </div>
+          </div>
+
+          <!-- دسترسی سریع -->
+          <div class="footer-section">
+            <h4>دسترسی سریع</h4>
+            <ul>
+              <li>
+                <a href="#home"> <i class="ri-home-4-line"></i> صفحه اصلی </a>
+              </li>
+
+              <li>
+                <a href="#pro">
+                  <i class="ri-shopping-bag-3-line"></i> مشاهده محصولات
+                </a>
+              </li>
+
+              <li>
+                <a href="#add">
+                  <i class="ri-customer-service-2-line"></i> خدمات فروشگاه
+                </a>
+              </li>
+
+              <li>
+                <a href="#about">
+                  <i class="ri-information-line"></i> چرا ابوعلی؟
+                </a>
+              </li>
+
+              <li>
+                <a href="#contact"> <i class="ri-mail-line"></i> تماس با ما </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- بخش‌های فروشگاه -->
+          <div class="footer-section">
+            <h4>بخش‌های فروشگاه</h4>
+            <ul>
+              <li>
+                <a href="#pro">
+                  <i class="ri-seedling-line"></i> برنج و غلات
+                </a>
+              </li>
+
+              <li>
+                <a href="#pro">
+                  <i class="ri-oil-line"></i> روغن و مواد غذایی
+                </a>
+              </li>
+
+              <li>
+                <a href="#pro">
+                  <i class="ri-cup-line"></i> چای و نوشیدنی‌ها
+                </a>
+              </li>
+
+              <li>
+                <a href="#pro">
+                  <i class="ri-goblet-line"></i> لبنیات و تخم‌مرغ
+                </a>
+              </li>
+
+              <li>
+                <a href="#pro">
+                  <i class="ri-cake-3-line"></i> تنقلات و خوراکی‌ها
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>آدرس فروشگاه</h4>
+            <p><i class="ri-map-pin-line"></i> مشهد میدان پنجتن نبش پنجتن 87</p>
+          </div>
+        </div>
+        <div class="footer-b">
+          <p id="copyright">
+            فروشگاه اینترنتی ابوعلی تمامی حقوق محفوظ است 1405
+          </p>
+        </div>
+      </div>
+    </footer>
+    <div class="back-to-top" id="backToTop">
+      <i class="ri-arrow-up-line"></i>
+    </div>
+  </body>
+</html>
